@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-22",
   "positions": [
     {
       "symbol": "RIOT",
@@ -10,76 +10,76 @@
       "equity": 18225.477461566537,
       "roi": -0.08872612692167314,
       "trade_count": 27,
-      "bars_since_trade": 1,
+      "bars_since_trade": 2,
       "peak_equity": 30722.33835714063,
       "max_drawdown": 0.4331250585945652,
       "started_at": "2026-05-01T00:00:00Z",
-      "updated_at": "2026-12-19T00:19:51.442115471Z",
+      "updated_at": "2026-12-22T01:59:02.796671766Z",
       "pending_order_usd": 0
     },
     {
       "symbol": "SOXL",
-      "shares": 27.448628364212095,
-      "cash": 3788.949803062981,
+      "shares": 0,
+      "cash": 4957.285525483225,
       "initial_capital": 20000,
       "last_price": 45.27000045776367,
-      "equity": 5031.549221675848,
-      "roi": -0.7484225389162076,
-      "trade_count": 72,
+      "equity": 4957.285525483225,
+      "roi": -0.7521357237258388,
+      "trade_count": 73,
       "bars_since_trade": 1,
       "peak_equity": 27180.527660062926,
       "max_drawdown": 0.8637298619603747,
       "started_at": "2026-05-01T00:00:00Z",
-      "updated_at": "2026-12-19T00:19:51.512357476Z",
-      "pending_order_usd": -1242.5994186128664
+      "updated_at": "2026-12-22T01:59:02.879071896Z",
+      "pending_order_usd": 0
     },
     {
       "symbol": "LABU",
-      "shares": 33.5326645382523,
-      "cash": 17176.772701847956,
+      "shares": 0.5815561826062398,
+      "cash": 25227.491631427896,
       "initial_capital": 20000,
       "last_price": 240.22999572753906,
-      "equity": 25232.324560605306,
-      "roi": 0.2616162280302654,
-      "trade_count": 71,
+      "equity": 25367.198870690718,
+      "roi": 0.26835994353453585,
+      "trade_count": 72,
       "bars_since_trade": 1,
       "peak_equity": 27711.00133611686,
       "max_drawdown": 0.1515491951359209,
       "started_at": "2026-05-01T00:00:00Z",
-      "updated_at": "2026-12-19T00:19:51.572073083Z",
-      "pending_order_usd": -8055.551857917096
+      "updated_at": "2026-12-22T01:59:02.950298677Z",
+      "pending_order_usd": 0
     },
     {
       "symbol": "CHAT",
-      "shares": 54.55130254840029,
-      "cash": 12068.783641087868,
+      "shares": 109.47594700405999,
+      "cash": 8017.708253652154,
       "initial_capital": 20000,
       "last_price": 75.77999877929688,
-      "equity": 16202.681281614696,
-      "roi": -0.18986593591926526,
-      "trade_count": 35,
+      "equity": 16313.79538398219,
+      "roi": -0.18431023080089048,
+      "trade_count": 36,
       "bars_since_trade": 1,
       "peak_equity": 25670.829304869552,
       "max_drawdown": 0.3780099904462261,
       "started_at": "2026-05-01T00:00:00Z",
-      "updated_at": "2026-12-19T00:19:51.646049271Z",
-      "pending_order_usd": 4050.670320403674
+      "updated_at": "2026-12-22T01:59:03.062567651Z",
+      "pending_order_usd": 3554.5717128321603
     },
     {
       "symbol": "TAN",
-      "shares": 163.4491780721138,
-      "cash": 10292.454671332183,
+      "shares": 1.5899781615126802,
+      "cash": 16463.677062440293,
       "initial_capital": 20000,
       "last_price": 38.70000076293945,
-      "equity": 16617.93798742481,
-      "roi": -0.16910310062875944,
-      "trade_count": 31,
+      "equity": 16525.20921850389,
+      "roi": -0.17373953907480555,
+      "trade_count": 32,
       "bars_since_trade": 1,
       "peak_equity": 20980.325523601587,
       "max_drawdown": 0.24422792352191858,
       "started_at": "2026-05-01T00:00:00Z",
-      "updated_at": "2026-12-19T00:19:51.740939747Z",
-      "pending_order_usd": -6174.927038584909
+      "updated_at": "2026-12-22T01:59:03.144452416Z",
+      "pending_order_usd": 0
     }
   ],
   "history": [
@@ -10750,6 +10750,78 @@
       "fill_mode": "open",
       "trades": 31,
       "max_dd": 0.24422792352191858
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "RIOT",
+      "close": 18.389999389648438,
+      "equity": 18225.477461566537,
+      "roi": -0.08872612692167314,
+      "signal": -0.10376090854384368,
+      "target": 0.6132587478919935,
+      "order_usd": 0,
+      "trades": 27,
+      "max_dd": 0.4331250585945652
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "SOXL",
+      "close": 45.27000045776367,
+      "equity": 4957.285525483225,
+      "roi": -0.7521357237258388,
+      "signal": 4.360004420494733,
+      "target": 8.089452513286182e-19,
+      "order_usd": -1169.0370862201214,
+      "fill_price": 42.59000015258789,
+      "fill_time": "2026-12-22",
+      "fill_mode": "open",
+      "trades": 73,
+      "max_dd": 0.8637298619603747
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "LABU",
+      "close": 240.22999572753906,
+      "equity": 25367.198870690718,
+      "roi": 0.26835994353453585,
+      "signal": 1.5844611776815596,
+      "target": 4.7025236328272753e-11,
+      "order_usd": -8055.551857917096,
+      "fill_price": 244.47000122070312,
+      "fill_time": "2026-12-22",
+      "fill_mode": "open",
+      "trades": 72,
+      "max_dd": 0.1515491951359209
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "CHAT",
+      "close": 75.77999877929688,
+      "equity": 16313.79538398219,
+      "roi": -0.18431023080089048,
+      "signal": -0.09692114191612611,
+      "target": 0.7264194851185792,
+      "order_usd": 4050.670320403674,
+      "fill_price": 73.70999908447266,
+      "fill_time": "2026-12-22",
+      "fill_mode": "open",
+      "trades": 36,
+      "max_dd": 0.3780099904462261
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "TAN",
+      "close": 38.70000076293945,
+      "equity": 16525.20921850389,
+      "roi": -0.17373953907480555,
+      "signal": 1.3822244417582814,
+      "target": 5.619147639308274e-7,
+      "order_usd": -6174.927038584909,
+      "fill_price": 38.150001525878906,
+      "fill_time": "2026-12-22",
+      "fill_mode": "open",
+      "trades": 32,
+      "max_dd": 0.24422792352191858
     }
   ],
   "summary": [
@@ -10759,39 +10831,39 @@
       "roi": -0.08872612692167314,
       "max_dd": 0.4331250585945652,
       "trade_count": 27,
-      "days_since_start": 232
+      "days_since_start": 235
     },
     {
       "symbol": "SOXL",
-      "equity": 5031.549221675848,
-      "roi": -0.7484225389162076,
+      "equity": 4957.285525483225,
+      "roi": -0.7521357237258388,
       "max_dd": 0.8637298619603747,
-      "trade_count": 72,
-      "days_since_start": 232
+      "trade_count": 73,
+      "days_since_start": 235
     },
     {
       "symbol": "LABU",
-      "equity": 25232.324560605306,
-      "roi": 0.2616162280302654,
+      "equity": 25367.198870690718,
+      "roi": 0.26835994353453585,
       "max_dd": 0.1515491951359209,
-      "trade_count": 71,
-      "days_since_start": 232
+      "trade_count": 72,
+      "days_since_start": 235
     },
     {
       "symbol": "CHAT",
-      "equity": 16202.681281614696,
-      "roi": -0.18986593591926526,
+      "equity": 16313.79538398219,
+      "roi": -0.18431023080089048,
       "max_dd": 0.3780099904462261,
-      "trade_count": 35,
-      "days_since_start": 232
+      "trade_count": 36,
+      "days_since_start": 235
     },
     {
       "symbol": "TAN",
-      "equity": 16617.93798742481,
-      "roi": -0.16910310062875944,
+      "equity": 16525.20921850389,
+      "roi": -0.17373953907480555,
       "max_dd": 0.24422792352191858,
-      "trade_count": 31,
-      "days_since_start": 232
+      "trade_count": 32,
+      "days_since_start": 235
     }
   ]
 }
